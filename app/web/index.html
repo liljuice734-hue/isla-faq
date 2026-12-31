@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask Mopane Home Store | demo</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><strong>Mopane Home Store</strong><nav><a href="./" aria-current="page">Ask</a><a href="staff.html">Staff</a></nav></header>
+  <main class="chat">
+    <section>
+      <h1>Ask about delivery, payment, returns or the store</h1>
+      <p class="lead">This automatic assistant answers from the store's approved documents. If it doesn't know, it passes you to a person.</p>
+      <div id="log" role="log" aria-live="polite" aria-label="Conversation" tabindex="0"></div>
+      <form id="ask">
+        <label for="question" class="hidden">Your question</label>
+        <input id="question" maxlength="300" minlength="2" required autocomplete="off" placeholder="Type your question">
+        <button class="main">Ask</button>
+      </form>
+      <p id="problem" role="alert" hidden></p>
+    </section>
+    <aside><h2>Topics</h2><div id="topics"></div></aside>
+  </main>
+  <footer>Demo by IslaTech. The store and its rules are invented.</footer>
+  <script type="module" src="chat.js"></script>
+</body>
+</html>

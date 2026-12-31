@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff | Mopane Home Store demo</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><strong>Mopane Home Store</strong><nav><a href="./">Ask</a><a href="staff.html" aria-current="page">Staff</a></nav></header>
+  <main>
+    <p id="problem" role="alert" hidden></p>
+    <form id="login" hidden><h1>Staff sign in</h1>
+      <label>Password<input type="password" name="password" required autocomplete="current-password"></label><button class="main">Sign in</button></form>
+    <div id="inbox" hidden>
+      <div class="row"><h1 id="count"></h1><button id="logout">Sign out</button></div>
+      <div class="columns">
+        <section aria-label="Customer requests" id="requests"></section>
+        <aside><h2>Questions with no answer</h2><p class="lead">Add these to a document if customers keep asking. Phone numbers and emails are removed.</p><ul id="gaps"></ul>
+          <h2>Approved documents</h2><ul id="documents"></ul></aside>
+      </div>
+    </div>
+  </main>
+  <footer>Demo by IslaTech. The store and its customers are invented.</footer>
+  <script type="module" src="staff.js"></script>
+</body>
+</html>
